@@ -1,11 +1,17 @@
-# For PCBs designed using KiCad: http://www.kicad-pcb.org/
-# Format documentation: http://kicad-pcb.org/help/file-formats/
+# For PCBs designed using KiCad: https://www.kicad.org/
+# Format documentation: https://kicad.org/help/file-formats/
+
+# virtual environment for kicad scripts
+venv/
 
 # Temporary files
 *.000
 *.bak
 *.bck
 *.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups
+*.kicad_prl
 *.sch-bak
 *~
 _autosave-*
@@ -13,6 +19,11 @@ _autosave-*
 *-save.pro
 *-save.kicad_pcb
 fp-info-cache
+fp-lib-table
+~*.lck
+\#auto_saved_files#
+wing-combo-backups/*
+production/backups/*
 
 # Netlist files (exported from Eeschema)
 *.net
@@ -24,3 +35,10 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+production/backups/
+production/netlist.ipc
+!production/*bom.csv
+!production/*positions.csv
+
+# Production quote files
+sierra_quote.log
