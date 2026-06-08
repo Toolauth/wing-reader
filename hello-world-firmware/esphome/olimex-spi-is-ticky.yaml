@@ -1,0 +1,77 @@
+# Here is the reality of your pinout:
+#  - HSPI CLK (Pin 14): Free to use!
+#  - HSPI PICO / MOSI (Pin 15): Free to use!
+#  - HSPI CS (Pin 13): Free to use!
+#  - HSPI POCI / MISO (Pin 12): Blocked. 
+# Even though you dropped the SD card, GPIO 12 is hardwired to the 
+# Ethernet PHY power enable (ETH_POWER). Because you are using 
+# Ethernet, you absolutely need GPIO 12 to remain dedicated to 
+# turning the network chip on.
+# 
+# The Solution:
+# Because you cannot use GPIO 12, you still cannot use the default 
+# hardware HSPI bus in its entirety. You will still need to use the 
+# ESP32 GPIO Matrix to map your SPI POCI (MISO) line to a different, 
+# available pin (like GPIO 2, GPIO 4, or GPIO 35, depending on what 
+# else your board is doing). You will still be subject to the 40 MHz 
+# SPI speed limit, but as mentioned before, this is rarely a bottleneck.
+esphome:
+  name: olimex-maxed-gate
+  
+esp32:
+  board: esp32-poe
+  framework:
+    type: esp-idf
+
+ethernet:
+  type: LAN8720
+  mdc_pin: GPIO23
+  mdio_pin: GPIO18
+  clk_mode: GPIO17_OUT
+  phy_addr: 0
+  power_pin: GPIO12
+
+# SPI Bus Config
+spi:
+  clk_pin: GPIO14  
+  mosi_pin: GPIO15 
+  miso_pin: GPIO2  
+
+# Hardware Outputs for Feedback
+output:
+  - platform: ledc
+    pin: GPIO4
+    id: buzzer_pwm     
+  - platform: gpio
+    pin: GPIO5
+    id: led_red_gpio
+  - platform: gpio
+    pin: GPIO16
+    id: led_green_gpio
+
+rtttl:
+  output: buzzer_pwm
+  id: gate_buzzer
+
+light:
+  - platform: binary
+    output: led_red_gpio
+    id: red_led
+  - platform: binary
+    output: led_green_gpio
+    id: green_led
+
+# Advanced PN532 Configuration with IRQ and Reset
+pn532_spi:
+  id: nfc_reader
+  cs_pin: GPIO13   
+  irq_pin: GPIO32   # The reader will now instantly alert the ESP32 on card tap
+  reset_pin: GPIO33 # Allows ESPHome to auto-recover the chip if it freezes
+  update_interval: 1s
+  on_tag:
+    then:
+      - homeassistant.tag_scanned: !lambda 'return x;'
+      - light.turn_on: green_led
+      - rtttl.play: "short_chirp:d=24,o=5,b=150:c,e,g"
+      - delay: 400ms
+      - light.turn_off: green_led

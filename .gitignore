@@ -24,6 +24,7 @@ fp-lib-table
 \#auto_saved_files#
 wing-combo-backups/*
 production/backups/*
+.history/*
 
 # Netlist files (exported from Eeschema)
 *.net
