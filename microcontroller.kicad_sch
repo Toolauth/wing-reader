@@ -69,7 +69,7 @@
 	)
 	(text "Breakout Board Connections"
 		(exclude_from_sim no)
-		(at 36.83 127 0)
+		(at 36.83 175.26 0)
 		(effects
 			(font
 				(size 3.5 3.5)
@@ -81,7 +81,7 @@
 	)
 	(text "These are the connections for I2C, SPI, and \nthe Feather headers. There is also a 3.3V \nlinear regulator to power these daughter \nboards, without placing more draw on the \nFeather's onboard linear regulator (this \nincludes powering the ADE7953)."
 		(exclude_from_sim no)
-		(at 69.088 145.542 0)
+		(at 69.088 193.802 0)
 		(effects
 			(font
 				(size 1.75 1.75)
@@ -174,7 +174,7 @@
 		)
 	)
 	(sheet
-		(at 38.1 129.54)
+		(at 38.1 177.8)
 		(size 25.4 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -190,7 +190,7 @@
 		)
 		(uuid "76df30f3-bf0f-4a81-9e12-488966ab08bf")
 		(property "Sheetname" "breakoutboards"
-			(at 38.1 128.8284 0)
+			(at 38.1 177.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -201,7 +201,7 @@
 			)
 		)
 		(property "Sheetfile" "breakoutboards.kicad_sch"
-			(at 38.1 144.0946 0)
+			(at 38.1 192.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -261,6 +261,52 @@
 			(project "wing-reader"
 				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
 					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 38.1 132.08)
+		(size 25.4 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "940e6eee-700b-4cf1-a4b8-b55117ba7d53")
+		(property "Sheetname" "ESP32 Module"
+			(at 38.1 131.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32-module.kicad_sch"
+			(at 38.1 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "wing-reader"
+				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
+					(page "7")
 				)
 			)
 		)

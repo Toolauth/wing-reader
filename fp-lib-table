@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "buzzer") (type "KiCad") (uri "${KIPRJMOD}/odd-parts/buzzer/.pretty") (options "") (descr ""))
 	(lib (name "Olimex-POE") (type "KiCad") (uri "${KIPRJMOD}/odd-parts/olimex-poe-download") (options "") (descr ""))
+	(lib (name "usb-c") (type "KiCad") (uri "${KIPRJMOD}/odd-parts/usbc/.pretty") (options "") (descr ""))
 )
