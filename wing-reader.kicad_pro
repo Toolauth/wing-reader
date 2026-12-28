@@ -81,6 +81,42 @@
         [
           "courtyards_overlap|76290000|100792500|7524dc3a-95f6-4f62-a0b1-2c09b435a0b3|fbed86b2-4e50-4f5f-b7a6-4ec699e7ec8b",
           ""
+        ],
+        [
+          "items_not_allowed|89355000|27000000|0434e393-0f64-4bf2-9d75-61d3451fb350|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|40855000|80460000|7539ef3e-cec5-4b37-b09e-54576ae3aebe|8ed9b5bd-b589-49bc-a240-bfb61fd6a7ea|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|46525000|68425000|7539ef3e-cec5-4b37-b09e-54576ae3aebe|2c853e8d-96d3-46b5-b69c-5d679ef1fa52|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|46525000|69550000|7539ef3e-cec5-4b37-b09e-54576ae3aebe|2c853e8d-96d3-46b5-b69c-5d679ef1fa52|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|77495000|53500000|bf3972cd-ffe5-46ee-9a7e-d41534e2e3f6|497552dd-46d0-4004-9083-2dbf2c4259eb|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|78645000|53500000|bf3972cd-ffe5-46ee-9a7e-d41534e2e3f6|497552dd-46d0-4004-9083-2dbf2c4259eb|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|82215000|89370000|bf3972cd-ffe5-46ee-9a7e-d41534e2e3f6|e535d55d-f93e-4c76-8a94-7f4f675e6ee4|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|85495000|74250000|bf3972cd-ffe5-46ee-9a7e-d41534e2e3f6|99be2ea5-26c4-4a6d-aecf-a85c5739217a|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|85495000|84370000|bf3972cd-ffe5-46ee-9a7e-d41534e2e3f6|7a2dc8cf-36ea-4fd8-a819-740e28e2bc30|B.Cu",
+          ""
         ]
       ],
       "meta": {
