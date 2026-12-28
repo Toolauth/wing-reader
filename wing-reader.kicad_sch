@@ -5,100 +5,335 @@
 	(uuid "586efc0f-7de2-49a7-ac21-ecfef2f716d6")
 	(paper "USLetter")
 	(title_block
-		(title "ToolAuth Hardware | Overview | ESP32-DEVKITC-V4")
-		(date "2025-11-02")
-		(rev "1.4.3")
+		(title "Toolauth Wing-Reader | Overview")
+		(date "2026-12-26")
+		(rev "1.4.4")
 		(company "Corey Rice & MakeHaven")
-		(comment 1 "Highest Level Overview")
+		(comment 1 "RFID reader board for a Feather ESP32-S3, Olimex-POE or bare ESP32-S3.")
+		(comment 2 "One assembled board for all three. Sockets, module and USB-C are added by hand.")
 	)
 	(lib_symbols)
-	(text "The main MCU board is a 'Feather', and they can have 'Wings' plugged into them. \nThis is the biggest wing we are aware of: does that make it an albatross?"
-		(exclude_from_sim no)
-		(at 41.148 181.102 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
+	(rectangle
+		(start 139.7 36.83)
+		(end 264.16 58.42)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
 		)
-		(uuid "22d80e04-3855-455e-96b5-425d43d2e478")
-	)
-	(text "Toolauth | Wing-Combo"
-		(exclude_from_sim no)
-		(at 22.86 36.83 0)
-		(effects
-			(font
-				(size 10 10)
-				(thickness 2)
-				(bold yes)
-				(italic yes)
-			)
-			(justify left bottom)
+		(fill
+			(type none)
 		)
-		(uuid "263a917f-5785-48e0-993a-40dec48716de")
+		(uuid "0c8d4e32-1057-4deb-9df8-156e8d674484")
 	)
-	(text "feather specification: https://learn.adafruit.com/adafruit-feather/feather-specification"
+	(rectangle
+		(start 15.24 81.28)
+		(end 137.16 137.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2a196c20-c0c1-4038-9183-ca04bdef1967")
+	)
+	(rectangle
+		(start 15.24 36.83)
+		(end 137.16 78.74)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6ddebdb0-4f58-484d-bd05-e41c3344b87e")
+	)
+	(rectangle
+		(start 139.7 97.79)
+		(end 264.16 115.57)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aee62dab-e174-40ca-8b89-0edcabf4db02")
+	)
+	(rectangle
+		(start 139.7 60.96)
+		(end 264.16 95.25)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "de1ff8c6-3399-4992-9ef4-8567bb5256f5")
+	)
+	(rectangle
+		(start 139.7 118.11)
+		(end 264.16 137.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ec44f943-1dcb-46e5-8e2c-05c122164bff")
+	)
+	(text "Specification: https://learn.adafruit.com/adafruit-feather/feather-specification"
 		(exclude_from_sim no)
-		(at 81.788 187.198 0)
+		(at 142.24 50.41 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.5 1.5)
 			)
+			(justify left top)
 			(href "https://learn.adafruit.com/adafruit-feather/feather-specification")
 		)
-		(uuid "72b244ea-5f34-4d41-95e6-ca6bdf2f4a46")
+		(uuid "122b7f73-c3f7-4aa9-9986-1b32e8565fc6")
 	)
-	(text "Microcontroller"
+	(text "Soldered to the board for the lowest profile, with its own USB-C port and regulator. Also\nneeds JP2 closed."
 		(exclude_from_sim no)
-		(at 48.26 93.98 0)
+		(at 142.24 105.41 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "27ee5e5b-b9bf-4c35-85af-1fc2a7a01eaa")
+	)
+	(text "This MCU gets a lot of love in the Toolauth project, for reliability."
+		(exclude_from_sim no)
+		(at 142.24 80.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "5c0ed934-d450-471b-8911-ba59413badd1")
+	)
+	(text "Option 2: Olimex-POE or Olimex-POE-ISO"
+		(exclude_from_sim no)
+		(at 142.24 63.5 0)
+		(effects
+			(font
+				(size 2.54 2.54)
 				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "9f4c5b91-08f5-46ae-b027-5c82091afb5a")
+		(uuid "65832a9c-168b-452c-89ad-58c238e6e80a")
 	)
-	(text "This section of the schematic covers everything \nthat happens at 3.3VDC or 5VDC, including the \nmicrocontroller, peripherals, and some of the \nsimple circuits needed to support the operation.\n\nPower for this section is provided by a sealed \nswitching transformer soldered onto the board. "
+	(text "Option 3: Bare ESP32-S3 Module"
 		(exclude_from_sim no)
-		(at 29.21 128.27 0)
+		(at 142.24 100.33 0)
 		(effects
 			(font
-				(size 2.5 2.5)
+				(size 2.54 2.54)
+				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "b4951989-c724-4b23-a717-a76551f1df46")
+		(uuid "68408b88-de0a-4c94-b21a-3386763277cd")
 	)
-	(text "Part of the Toolauth Project: https://github.com/Toolauth/\n\nThis device is intended to help simplify the process of setting up and managing tool authorization \ncontrol, in a shared workshop environment. \n\nSpecifically, this is designed for use at MakeHaven, in New Haven, Connecticut, USA from a previous\nsolution. The circuit board shown here includes a place for an Adafruit Feather ESP32 microcontroller \n(with wifi) to sit into place, and manage the functions of the board and ultimately control access \nto power a tool. This schematic is broken into several pages to better clarify the circuit.\n"
+	(text "Design files: https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware"
 		(exclude_from_sim no)
-		(at 36.068 79.502 0)
+		(at 142.24 84.03 0)
 		(effects
 			(font
-				(size 2.5 2.5)
+				(size 1.5 1.5)
 			)
-			(justify left bottom)
+			(justify left top)
+			(href "https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware")
+		)
+		(uuid "7dc971dc-8752-4baf-9726-4eac472ea3c2")
+	)
+	(text "The rest of the schematic is split into several pages to keep it clear. Start with the\nmicrocontroller page."
+		(exclude_from_sim no)
+		(at 17.78 88.9 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "7fafac8a-52b1-48c9-8440-53e417a3d27b")
+	)
+	(text "RFID reader board for tool authorization in a shared workshop."
+		(exclude_from_sim no)
+		(at 15.24 28.194 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "81b10c7c-a26d-44ad-8af5-0b101c1751bc")
+	)
+	(text "Everything here runs at 3.3VDC or 5VDC. There are no other voltage levels and no\nalternating current."
+		(exclude_from_sim no)
+		(at 17.78 61.23 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "92638b37-019e-4138-ba0d-966fda052f27")
+	)
+	(text "About"
+		(exclude_from_sim no)
+		(at 17.78 39.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "92f01fb7-56ff-43dd-9261-331698e6d6cc")
+	)
+	(text "This device helps simplify setting up and managing tool authorization in a shared\nworkshop. It is designed for MakeHaven, in New Haven, Connecticut, USA, building on a\nprevious solution."
+		(exclude_from_sim no)
+		(at 17.78 44.45 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "985973f9-faf1-44d8-af6c-0cc640ff00bc")
+	)
+	(text "Schematic Pages"
+		(exclude_from_sim no)
+		(at 17.78 83.82 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "adc1fdd2-0afb-4eff-b01d-a2cc12668294")
+	)
+	(text "Part of the Toolauth Project: https://github.com/Toolauth/"
+		(exclude_from_sim no)
+		(at 17.78 67.19 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
 			(href "https://github.com/Toolauth/")
 		)
-		(uuid "b6c06f01-68a4-445d-9847-bc7bc38fecfe")
+		(uuid "c721a130-5f63-47d6-909f-df4922504cd2")
 	)
-	(text "Based on Adafruit Feather ESP32 boards"
+	(text "Toolauth Wing-Reader"
 		(exclude_from_sim no)
-		(at 35.052 177.8 0)
+		(at 15.24 25.4 0)
 		(effects
 			(font
-				(size 3 3)
-				(thickness 0.6)
+				(size 5 5)
 				(bold yes)
-				(italic yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "dd05ed5c-2daf-46bc-bb9c-46fb44594e0f")
+		(uuid "ce02dbd0-44ae-4dd6-b1b3-d0ec453ff21d")
+	)
+	(text "Use WROOM versions only. WROVER versions use GPIO16 internally."
+		(exclude_from_sim no)
+		(at 142.24 76.97 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "df4419fa-c68d-4402-996d-bfac35fe42d9")
+	)
+	(text "Plugs into sockets and is powered through its USB-C port from a POE splitter. Pins follow\nToolauth conventions, for simplicity."
+		(exclude_from_sim no)
+		(at 142.24 44.45 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f148a5e6-5e77-442a-aa6c-bfe1242b95d4")
+	)
+	(text "One Board, Fit One Option"
+		(exclude_from_sim no)
+		(at 142.24 120.65 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f55f7d8a-bf5a-45a6-85d2-9f9dc41ed149")
+	)
+	(text "Option 1: Adafruit ESP32-S3 Feather"
+		(exclude_from_sim no)
+		(at 142.24 39.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f6e0438e-5d07-4441-a484-b87c5c7fa364")
+	)
+	(text "Plugs into sockets and is powered over Ethernet (POE), for a more reliable connection. The\nISO version is a favorite, because it can safely be programmed over USB while plugged in to\nPOE. On the non-ISO version, unplug Ethernet first."
+		(exclude_from_sim no)
+		(at 142.24 68.58 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "fba022db-31df-426b-b411-3a8185011ae6")
+	)
+	(text "The board reads RFID cards and shows the result with a status LED and a buzzer. It takes\none microcontroller, which talks to the rest of the Toolauth system over the network.\nOther Toolauth boards switch the power to tools."
+		(exclude_from_sim no)
+		(at 17.78 52.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "fe6d6642-e50c-4fc1-ab7f-50bccfde2da0")
+	)
+	(text "The small parts are assembled at the factory. Solder on the sockets, or the bare module and\nUSB-C, as needed. All options share the same signals, so fit only one."
+		(exclude_from_sim no)
+		(at 142.24 125.73 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "ffc932b5-ac03-426e-a4ba-93013e2584f3")
 	)
 	(sheet
-		(at 49.53 137.16)
+		(at 55.88 102.87)
 		(size 41.91 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -114,7 +349,7 @@
 		)
 		(uuid "3f0e9b91-fe15-47d5-84d6-aa71b368b91e")
 		(property "Sheetname" "microcontroller"
-			(at 49.53 136.4484 0)
+			(at 55.88 102.1584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +360,7 @@
 			)
 		)
 		(property "Sheetfile" "microcontroller.kicad_sch"
-			(at 49.53 161.8746 0)
+			(at 55.88 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

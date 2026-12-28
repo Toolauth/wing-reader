@@ -3,7 +3,15 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "324749be-8002-4e04-b37b-c47e2d784bf4")
-	(paper "A4")
+	(paper "USLetter")
+	(title_block
+		(title "Olimex-POE Reference")
+		(date "2026-12-26")
+		(rev "1.4.4")
+		(company "Corey Rice & MakeHaven")
+		(comment 1 "Reference only: the Olimex plugs into J5 and J6 on the breakout page.")
+		(comment 2 "Pins shown here match those sockets. Use them for firmware.")
+	)
 	(lib_symbols
 		(symbol "Olimex-POE:ESP32-POE"
 			(pin_names
@@ -972,69 +980,252 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "https://www.olimex.com/Products/IoT/ESP32/ESP32-POE/open-source-hardware"
+	(rectangle
+		(start 15.24 88.9)
+		(end 137.16 106.68)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0eb6f30b-179d-425b-81d2-f18ce88c10b7")
+	)
+	(rectangle
+		(start 15.24 36.83)
+		(end 137.16 63.5)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3d7ce9b4-acc1-4af6-b517-41199764deba")
+	)
+	(rectangle
+		(start 139.7 36.83)
+		(end 264.16 124.46)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6b65ca63-64ff-4f17-b695-a9ba024f68a9")
+	)
+	(rectangle
+		(start 15.24 66.04)
+		(end 137.16 86.36)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "94d70060-5c4b-42a0-8e83-4d259826962f")
+	)
+	(rectangle
+		(start 15.24 109.22)
+		(end 137.16 124.46)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e21c77cc-f886-44ad-978d-62fbc6b7bd01")
+	)
+	(text "Pin Connections"
 		(exclude_from_sim no)
-		(at 19.558 20.828 0)
+		(at 142.24 39.37 0)
 		(effects
 			(font
-				(size 3.81 3.81)
+				(size 2.54 2.54)
+				(bold yes)
 			)
-			(justify left)
+			(justify left top)
+		)
+		(uuid "094234b6-560f-4bc8-8045-4e077758d999")
+	)
+	(text "Powered over Ethernet (POE). On the non-ISO version, unplug Ethernet before connecting\nUSB. The ISO version adds galvanic isolation, so it is safe to use USB while on POE."
+		(exclude_from_sim no)
+		(at 17.78 73.66 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "139ab3ac-00e9-476d-a8cd-bc43356c3de0")
+	)
+	(text "POE: https://www.olimex.com/Products/IoT/ESP32/ESP32-POE/open-source-hardware"
+		(exclude_from_sim no)
+		(at 17.78 50.41 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
 			(href "https://www.olimex.com/Products/IoT/ESP32/ESP32-POE/open-source-hardware")
 		)
-		(uuid "0371be8b-69d9-4916-98bd-56e2621bf829")
+		(uuid "43e4d70b-87d1-4f5e-a7cb-ea8d6abf2577")
 	)
-	(text "This shows a component to represent the \nOlimex POE Footprint , as it will be \nseated in place. However, the component \nitself is not included on the circuit \nboard, instead seating into some breakout \nheaders for easy replacement. This page \nis for reference only, not design.\n\n-------------\n\nWe love Olimex boards because they are\nso friendly to the open hardware world. \nSpecifically, their POE lineup includes \nthe 'basic' Olimex-POE which works great.\nAnd the POE-ISO that has galvanic isolation\nthat is better in some situations. The best \npart is this footprint will work for either. "
+	(text "Why Olimex?"
 		(exclude_from_sim no)
-		(at 32.766 157.226 0)
+		(at 17.78 111.76 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 2.54 2.54)
+				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "1d5f1fd8-128f-4914-bee4-f8a4d5bc299d")
+		(uuid "4dd94bbd-5b99-4400-9341-7e8907f17731")
 	)
-	(text "https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware"
+	(text "Power"
 		(exclude_from_sim no)
-		(at 19.558 29.464 0)
+		(at 17.78 68.58 0)
 		(effects
 			(font
-				(size 3.81 3.81)
+				(size 2.54 2.54)
+				(bold yes)
 			)
-			(justify left)
+			(justify left top)
+		)
+		(uuid "7785e0d6-1c8c-49a3-805b-617598c7ad4d")
+	)
+	(text "For reference only. The Olimex plugs into J5 and J6 on the breakout page."
+		(exclude_from_sim no)
+		(at 15.24 28.194 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "797f2185-ca0d-4195-a6f1-b0d00da44795")
+	)
+	(text "These labels match the sockets, so use them for firmware."
+		(exclude_from_sim no)
+		(at 142.24 44.45 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "84f50d2a-9030-4703-90c7-c9abf5e2bd72")
+	)
+	(text "POE-ISO: https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware"
+		(exclude_from_sim no)
+		(at 17.78 53.94 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
 			(href "https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware")
 		)
-		(uuid "3ace12c6-f784-4e57-9ce4-f25f3023e312")
+		(uuid "94cae6b1-42a2-4e32-8cd0-d97f620c0f57")
 	)
-	(text "Olimex-POE Compatable Board"
+	(text "Which Board to Use"
 		(exclude_from_sim no)
-		(at 26.416 52.578 0)
+		(at 17.78 39.37 0)
 		(effects
 			(font
-				(size 10 10)
-				(thickness 0.7)
+				(size 2.54 2.54)
 				(bold yes)
-				(italic yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "3aeed174-504f-4938-be02-03db062aab7b")
+		(uuid "9b22b811-9ca2-4167-91e0-31dd52e8d9b8")
 	)
-	(text ">[!NOTE]\n> This board is only wired for \nSPI communication, which brings \nthe benefit of an IRQ and reset \nfor easier communication to the\nElechouse Red-Square RFID readers."
+	(text "Reader Connection"
 		(exclude_from_sim no)
-		(at 196.088 148.59 0)
+		(at 17.78 91.44 0)
 		(effects
 			(font
-				(size 2.032 2.032)
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c67ffebe-1060-4819-83dd-4f8085cbb7b8")
+	)
+	(text "Use the Olimex-POE or Olimex-POE-ISO. Both fit the same sockets. WROOM versions only, not\nWROVER."
+		(exclude_from_sim no)
+		(at 17.78 44.45 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "c842214b-f0b0-4aaa-ac03-de8d980a5125")
+	)
+	(text "This board talks to the Elechouse Red Square reader over SPI only, with IRQ and reset\nlines. I2C is not connected."
+		(exclude_from_sim no)
+		(at 17.78 96.52 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "d490fafc-02fd-4ce7-9492-6d78db29b04e")
+	)
+	(text "Olimex-POE Reference"
+		(exclude_from_sim no)
+		(at 15.24 25.4 0)
+		(effects
+			(font
+				(size 5 5)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "9a0b659a-ba56-4cd6-9a7b-ab7dda15fc33")
+		(uuid "f40a95d2-bbe4-4abf-b3d9-0df3c9585cf0")
+	)
+	(text "We love Olimex boards because they are so friendly to the open hardware world."
+		(exclude_from_sim no)
+		(at 17.78 116.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f4ac6cf7-1890-4d7c-82fb-58e1230c558a")
+	)
+	(no_connect
+		(at 175.26 95.25)
+		(uuid "0ced1d78-e665-4ed5-b25d-5f670bb5ede8")
+	)
+	(no_connect
+		(at 175.26 90.17)
+		(uuid "15b33dde-1489-477b-813d-dc1136ec4e62")
+	)
+	(no_connect
+		(at 231.14 90.17)
+		(uuid "7a0972f8-6a89-48ee-a76c-f5c2f76fc0dc")
+	)
+	(no_connect
+		(at 231.14 85.09)
+		(uuid "82e6b2f2-5ca5-4a6d-9def-138897921854")
 	)
 	(wire
 		(pts
-			(xy 247.65 71.12) (xy 247.65 76.2)
+			(xy 231.14 69.85) (xy 231.14 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1044,7 +1235,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 111.76) (xy 247.65 115.57)
+			(xy 231.14 110.49) (xy 231.14 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1054,7 +1245,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 78.74) (xy 255.27 78.74)
+			(xy 231.14 77.47) (xy 238.76 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1064,7 +1255,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 78.74) (xy 255.27 71.12)
+			(xy 238.76 77.47) (xy 238.76 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1074,7 +1265,7 @@
 	)
 	(global_label "buzz"
 		(shape output)
-		(at 247.65 93.98 0)
+		(at 231.14 95.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1084,7 +1275,31 @@
 		)
 		(uuid "02438ce0-dd3e-4e5d-8190-6e77ac3e0372")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.9894 93.98 0)
+			(at 238.28 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SP1"
+		(shape bidirectional)
+		(at 231.14 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1ddf12d5-2b27-4cdd-99ad-2aa9548e55d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1098,17 +1313,17 @@
 	)
 	(global_label "led-red"
 		(shape output)
-		(at 247.65 96.52 0)
+		(at 175.26 100.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "430a89a5-f970-42e7-81bb-77b9aed8406d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 258.1342 96.52 0)
+			(at 164.49 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1116,13 +1331,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
-	(global_label "CS-2"
+	(global_label "RSTPD_N"
 		(shape output)
-		(at 247.65 91.44 0)
+		(at 231.14 100.33 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1130,9 +1345,9 @@
 			)
 			(justify left)
 		)
-		(uuid "43380786-da0f-4f69-958e-87166928605e")
+		(uuid "4e6b78b0-f90c-48f4-9753-646d58a34912")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.8966 91.44 0)
+			(at 241.91 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1146,17 +1361,17 @@
 	)
 	(global_label "POCI"
 		(shape input)
-		(at 247.65 88.9 0)
+		(at 175.26 87.63 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "51cb3790-ec17-4d28-9b25-2c771b3cc820")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.1105 88.9 0)
+			(at 168.12 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1164,13 +1379,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
 	(global_label "RST0"
 		(shape input)
-		(at 191.77 104.14 180)
+		(at 175.26 92.71 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1180,7 +1395,7 @@
 		)
 		(uuid "61baeb1f-e703-43d0-8d2b-ca561d19068c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.1282 104.14 0)
+			(at 168.12 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1194,17 +1409,17 @@
 	)
 	(global_label "IRQ"
 		(shape input)
-		(at 191.77 101.6 180)
+		(at 231.14 102.87 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "8ee57556-832b-40ac-a12e-d10ed5c89f6b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.5795 101.6 0)
+			(at 237.07 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1212,13 +1427,13 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
 	(global_label "CS-1"
 		(shape output)
-		(at 247.65 99.06 0)
+		(at 231.14 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1228,7 +1443,7 @@
 		)
 		(uuid "a28a3fb5-3bb6-48ed-9a03-9fb62188cf7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.8966 99.06 0)
+			(at 238.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1241,8 +1456,8 @@
 		)
 	)
 	(global_label "SCK"
-		(shape input)
-		(at 247.65 101.6 0)
+		(shape output)
+		(at 231.14 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1252,7 +1467,7 @@
 		)
 		(uuid "cee77fd1-7fc0-4537-94b5-c18245299905")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254.3847 101.6 0)
+			(at 237.07 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1264,9 +1479,9 @@
 			)
 		)
 	)
-	(global_label "boot"
+	(global_label "reset"
 		(shape input)
-		(at 191.77 83.82 180)
+		(at 175.26 82.55 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1276,7 +1491,7 @@
 		)
 		(uuid "df45396d-1220-4cfa-9d9f-43948e11a2af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.6121 83.82 0)
+			(at 168.1021 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1290,7 +1505,31 @@
 	)
 	(global_label "led-grn"
 		(shape output)
-		(at 247.65 106.68 0)
+		(at 175.26 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e2b93ad5-12e7-4cbb-89dd-c84efe85ce12")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.49 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "boot"
+		(shape input)
+		(at 231.14 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1298,9 +1537,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e2b93ad5-12e7-4cbb-89dd-c84efe85ce12")
+		(uuid "f02a9914-8ed4-4683-885a-5c470b5b7c98")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 258.1946 106.68 0)
+			(at 231.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1313,8 +1552,8 @@
 		)
 	)
 	(global_label "PICO"
-		(shape input)
-		(at 247.65 104.14 0)
+		(shape output)
+		(at 231.14 105.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1324,7 +1563,7 @@
 		)
 		(uuid "f286a171-3c10-4037-b6ba-0e33cfc9e7c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.1105 104.14 0)
+			(at 238.28 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1338,7 +1577,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 247.65 71.12 0)
+		(at 231.14 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1348,7 +1587,7 @@
 		(dnp no)
 		(uuid "3aee8b57-1953-44fd-8e58-0676235e1810")
 		(property "Reference" "#PWR016"
-			(at 247.65 74.93 0)
+			(at 231.14 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1359,7 +1598,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 247.65 67.31 0)
+			(at 231.14 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1369,7 +1608,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 71.12 0)
+			(at 231.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1380,7 +1619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 71.12 0)
+			(at 231.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1391,7 +1630,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 247.65 71.12 0)
+			(at 231.14 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1415,7 +1654,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 255.27 71.12 0)
+		(at 238.76 69.85 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -1426,7 +1665,7 @@
 		(dnp no)
 		(uuid "cb7e9210-7517-4931-ac6d-cd622170aeb5")
 		(property "Reference" "#PWR09"
-			(at 255.27 74.93 0)
+			(at 238.76 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1437,7 +1676,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 255.27 67.056 0)
+			(at 238.76 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1447,7 +1686,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 71.12 0)
+			(at 238.76 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1458,7 +1697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 71.12 0)
+			(at 238.76 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1469,7 +1708,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 255.27 71.12 0)
+			(at 238.76 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1493,7 +1732,7 @@
 	)
 	(symbol
 		(lib_id "Olimex-POE:ESP32-POE")
-		(at 219.71 93.98 0)
+		(at 203.2 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1504,7 +1743,7 @@
 		(fields_autoplaced yes)
 		(uuid "e1973aec-c24c-4769-8794-834bc20dfa32")
 		(property "Reference" "U1"
-			(at 219.71 68.58 0)
+			(at 203.2 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1514,7 +1753,7 @@
 			)
 		)
 		(property "Value" "ESP32-POE"
-			(at 219.71 71.12 0)
+			(at 203.2 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1524,7 +1763,7 @@
 			)
 		)
 		(property "Footprint" "Olimex-POE:MODULE_ESP32-POE"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1536,7 +1775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1547,7 +1786,7 @@
 			)
 		)
 		(property "Description" "ESP32-WROOM32 ESP32 802.11 b/g/n (WiFi/WLAN/Wi-Fi 4), Bluetooth® Smart 4.x Low Energy (BLE) RF (Transceiver) 2.4GHz Evaluation Board"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1559,7 +1798,7 @@
 			)
 		)
 		(property "MF" "Olimex LTD"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1571,7 +1810,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "N/A"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1583,7 +1822,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1595,7 +1834,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1607,7 +1846,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/ESP32-POE/Olimex/view-part/?ref=eda"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1619,7 +1858,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1631,7 +1870,7 @@
 			)
 		)
 		(property "PARTREV" "L1"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1643,7 +1882,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESP32-POE/Olimex/view-part/?ref=snap"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1655,7 +1894,7 @@
 			)
 		)
 		(property "MP" "ESP32-POE"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1667,7 +1906,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1679,7 +1918,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Olimex LTD"
-			(at 219.71 93.98 0)
+			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1761,7 +2000,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 247.65 115.57 0)
+		(at 231.14 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1771,7 +2010,7 @@
 		(dnp no)
 		(uuid "fc36391b-9cd0-43e5-a912-a6adca5b82dd")
 		(property "Reference" "#PWR014"
-			(at 247.65 121.92 0)
+			(at 231.14 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1782,7 +2021,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 247.65 119.38 0)
+			(at 231.14 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1793,7 +2032,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 115.57 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1804,7 +2043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 115.57 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1815,7 +2054,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 247.65 115.57 0)
+			(at 231.14 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

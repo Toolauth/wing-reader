@@ -5,130 +5,255 @@
 	(uuid "5bb54eab-2962-4397-a18e-c5fdb30ff9d0")
 	(paper "USLetter")
 	(title_block
-		(date "2025-11-02")
-		(rev "1.4.3")
+		(title "Microcontroller Overview")
+		(date "2026-12-26")
+		(rev "1.4.4")
 		(company "Corey Rice & MakeHaven")
-		(comment 1 "All subpages for the Microcontroller level items")
+		(comment 1 "Links to the MCU options and their shared circuits.")
+		(comment 2 "Fit only one MCU: Feather, Olimex-POE, or bare ESP32-S3.")
 	)
 	(lib_symbols)
-	(text "This shows the relationships between all components running at 3.3VDC or 5VDC on the board. \nThese are all on the 'low voltage' side of the board. These are all united in their service \nto the Adafruit Feather board. Thinking about this design as a whole, it is our past experience\nand makerspace spirit that guided us towards making this a Feather Wing rather than integrate\nthe ESP32 on-board. If the microcontroller is removable, it is easier to program, and you can \nreplace a 'problematic feather' for any reason (without needing to rewire the tools). "
-		(exclude_from_sim no)
-		(at 34.036 57.15 0)
-		(effects
-			(font
-				(size 2.5 2.5)
-			)
-			(justify left bottom)
+	(rectangle
+		(start 139.7 58.42)
+		(end 264.16 91.44)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
 		)
-		(uuid "1af02779-8fa2-4b8d-a301-24cbee7fdcd6")
-	)
-	(text "This shows a component to represent the \nOlimex-POE or Olimex-POE-ISO board, as \nit will be seated in place. However, \nthe component itself is not included \non the circuit board, instead seating \ninto some breakout headers for easy \nreplacement. This page is for reference \nonly, not design.\n----\nExperience implementing things like this on \nnetworks has taught us that it can be handy\nto be able to get a new device/MAC address \nwithout needing to rewire the entire 'box'\nthat connects to the tool."
-		(exclude_from_sim no)
-		(at 185.42 115.316 0)
-		(effects
-			(font
-				(size 1.75 1.75)
-			)
-			(justify left bottom)
+		(fill
+			(type none)
 		)
-		(uuid "24d7745e-9842-4258-8d9c-020f4340aeae")
+		(uuid "0c43187a-da98-40e3-aa9f-b76ba37f4c03")
 	)
-	(text "This is a collection of the simple circuits \nthat translate between voltage levels, break \nout the programming buttons for the Feather, \ncontrol the buzzer, and control the indicator \nLEDs. Many of these circuits use a mix of 3.3v\nand 5 volts to be as bright/loud as possible.\n"
-		(exclude_from_sim no)
-		(at 181.864 148.336 0)
-		(effects
-			(font
-				(size 1.75 1.75)
-			)
-			(justify left bottom)
+	(rectangle
+		(start 15.24 129.54)
+		(end 137.16 162.56)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
 		)
-		(uuid "301e80af-5416-4b93-9940-5f5e22e6cc3a")
+		(fill
+			(type none)
+		)
+		(uuid "21091590-6152-41a7-b6ad-9fdef3cf4c57")
 	)
-	(text "Olimex-POE Core"
+	(rectangle
+		(start 139.7 93.98)
+		(end 264.16 127)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "450ff4b0-ed30-46c0-a4b1-e5898c8d6f52")
+	)
+	(rectangle
+		(start 15.24 93.98)
+		(end 137.16 127)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a9499995-6955-4d09-91a2-cd5e191cc8bc")
+	)
+	(rectangle
+		(start 15.24 36.83)
+		(end 264.16 55.88)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9f96ad8-61d3-4158-a499-afecda8047d3")
+	)
+	(rectangle
+		(start 15.24 58.42)
+		(end 137.16 91.44)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d7d417c6-bbb8-4776-b8e1-9fce788bda07")
+	)
+	(text "The status LED, the buzzer, and headers for optional reset and\nboot buttons. The buzzer runs from 5V to be as loud as possible.\nThe LED runs from 3.3V."
 		(exclude_from_sim no)
-		(at 152.654 73.406 0)
+		(at 50.8 138.94 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "19423096-7f35-4eb8-a0f2-435325708b41")
+	)
+	(text "Sockets for the Feather and Olimex, the PN532 reader connections\n(SPI), an I2C connector and spare pins (J22). The 3.3V supply\ncomes from whichever MCU option is fitted."
+		(exclude_from_sim no)
+		(at 175.26 103.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "38ea02e1-40ac-4e72-8de1-6abcea2cb587")
+	)
+	(text "Three MCU options, used one at a time, and the circuits they share."
+		(exclude_from_sim no)
+		(at 15.24 28.194 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "45319cc8-d26d-4575-ac9e-62ad43ed8292")
+	)
+	(text "Feather"
+		(exclude_from_sim no)
+		(at 17.78 60.96 0)
+		(effects
+			(font
+				(size 2.54 2.54)
 				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "35328d59-c919-4eea-aff4-455837320e04")
+		(uuid "4b530587-73d4-4b7f-8719-3efa95ec41c4")
 	)
-	(text "This shows a component to represent the \nAdafruit Feather board, as it will be \nseated in place. However, the component \nitself is not included on the circuit \nboard, instead seating into some breakout \nheaders for easy replacement. This page \nis for reference only, not design.\n----\nExperience implementing things like this on \nnetworks has taught us that it can be handy\nto be able to get a new device/MAC address \nwithout needing to rewire the entire 'box'\nthat connects to the tool."
+	(text "An ESP32-S3-WROOM-1 soldered to the board, with its own USB-C\nport and 3.3V regulator. The module and USB-C are fitted by\nhand. Then close JP2."
 		(exclude_from_sim no)
-		(at 69.342 112.522 0)
+		(at 50.8 103.38 0)
 		(effects
 			(font
-				(size 1.75 1.75)
+				(size 1.5 1.5)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "3a7ab80c-361a-49c0-8a0d-789b69d4c128")
+		(uuid "b46e793a-3333-4a35-a19a-e742d0355f38")
 	)
-	(text "Breakout Board Connections"
+	(text "Olimex-POE"
 		(exclude_from_sim no)
-		(at 36.83 175.26 0)
+		(at 142.24 60.96 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 2.54 2.54)
 				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "59c492da-66d1-4c13-a055-ebe32e8a3be2")
+		(uuid "c0d750d9-b67e-46d7-935b-2dab8ea5ab0d")
 	)
-	(text "These are the connections for I2C, SPI, and \nthe Feather headers. There is also a 3.3V \nlinear regulator to power these daughter \nboards, without placing more draw on the \nFeather's onboard linear regulator (this \nincludes powering the ADE7953)."
+	(text "Past experience and makerspace spirit guided us here. A removable MCU is easier to program, and you can replace a problem board, and get a new MAC address, without rewiring the entire box\nthat connects to the tool. The bare module is the low-profile exception."
 		(exclude_from_sim no)
-		(at 69.088 193.802 0)
+		(at 17.78 44.45 0)
 		(effects
 			(font
-				(size 1.75 1.75)
+				(size 1.5 1.5)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "5c0bf010-eec4-412c-a7fb-47851428f147")
-	)
-	(text "Lights, Sounds & Status"
-		(exclude_from_sim no)
-		(at 152.4 128.27 0)
-		(effects
-			(font
-				(size 3.5 3.5)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "8dc13897-b540-4b8a-adfb-a6145cbf6596")
-	)
-	(text "ESP32 Core"
-		(exclude_from_sim no)
-		(at 36.83 73.66 0)
-		(effects
-			(font
-				(size 3.5 3.5)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6f88849-16da-4fe3-b49a-14bc606ddeb3")
+		(uuid "cae5314b-729a-47e0-a975-244affed09cb")
 	)
 	(text "Microcontroller Overview"
 		(exclude_from_sim no)
-		(at 34.29 31.75 0)
+		(at 15.24 25.4 0)
 		(effects
 			(font
 				(size 5 5)
-				(thickness 1)
 				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "e889a208-8c11-4c5a-b276-88b744b17e86")
+		(uuid "d9516bd4-f378-4e52-9a14-8a52258045f6")
+	)
+	(text "Breakout Connections"
+		(exclude_from_sim no)
+		(at 142.24 96.52 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ea78f668-b424-4cf2-9ea2-2697b73dee97")
+	)
+	(text "Reference page for the Adafruit ESP32-S3 Feather, powered\nthrough its USB-C port from a POE splitter. The board itself is\nnot part of this circuit board. It plugs into sockets."
+		(exclude_from_sim no)
+		(at 50.8 67.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "ee27efad-c733-4d12-b77c-2f90d47bc585")
+	)
+	(text "Reference page for the Olimex-POE or Olimex-POE-ISO, powered over\nEthernet. The board itself is not part of this circuit board. It\nplugs into sockets."
+		(exclude_from_sim no)
+		(at 175.26 67.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f404f562-cf98-4472-ab7c-2ee782a1be0f")
+	)
+	(text "Why a Removable MCU?"
+		(exclude_from_sim no)
+		(at 17.78 39.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f5098604-822c-4bc8-afad-fb5ab0e1db22")
+	)
+	(text "Bare ESP32-S3 Module"
+		(exclude_from_sim no)
+		(at 17.78 96.52 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "fa278e12-3157-4d4b-842a-33d7660bc80d")
+	)
+	(text "Lights, Sounds & Status"
+		(exclude_from_sim no)
+		(at 17.78 132.08 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "fb602fa8-2875-496e-8a1f-1c43b5372751")
 	)
 	(sheet
-		(at 38.1 77.47)
+		(at 17.78 68.58)
 		(size 25.4 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -143,8 +268,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "72caadd5-963d-408a-b010-ddf83ca901da")
-		(property "Sheetname" "esp32core"
-			(at 38.1 76.7584 0)
+		(property "Sheetname" "feather"
+			(at 17.78 67.8684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -155,7 +280,7 @@
 			)
 		)
 		(property "Sheetfile" "esp32core.kicad_sch"
-			(at 38.1 92.0246 0)
+			(at 17.78 83.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -174,7 +299,7 @@
 		)
 	)
 	(sheet
-		(at 38.1 177.8)
+		(at 142.24 104.14)
 		(size 25.4 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -190,7 +315,7 @@
 		)
 		(uuid "76df30f3-bf0f-4a81-9e12-488966ab08bf")
 		(property "Sheetname" "breakoutboards"
-			(at 38.1 177.0884 0)
+			(at 142.24 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -201,7 +326,7 @@
 			)
 		)
 		(property "Sheetfile" "breakoutboards.kicad_sch"
-			(at 38.1 192.3546 0)
+			(at 142.24 118.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -220,8 +345,8 @@
 		)
 	)
 	(sheet
-		(at 153.67 76.2)
-		(size 26.67 16.51)
+		(at 142.24 68.58)
+		(size 25.4 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -236,7 +361,7 @@
 		)
 		(uuid "8d6e1ab2-1f9c-4406-b713-a5d80adf3b14")
 		(property "Sheetname" "olimex-poe"
-			(at 153.67 75.4884 0)
+			(at 142.24 67.8684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -247,7 +372,7 @@
 			)
 		)
 		(property "Sheetfile" "olimex-poe.kicad_sch"
-			(at 153.67 93.2946 0)
+			(at 142.24 83.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -266,8 +391,8 @@
 		)
 	)
 	(sheet
-		(at 38.1 132.08)
-		(size 25.4 15.24)
+		(at 17.78 104.14)
+		(size 25.4 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -282,7 +407,7 @@
 		)
 		(uuid "940e6eee-700b-4cf1-a4b8-b55117ba7d53")
 		(property "Sheetname" "ESP32 Module"
-			(at 38.1 131.3684 0)
+			(at 17.78 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -293,7 +418,7 @@
 			)
 		)
 		(property "Sheetfile" "esp32-module.kicad_sch"
-			(at 38.1 147.9046 0)
+			(at 17.78 118.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -312,7 +437,7 @@
 		)
 	)
 	(sheet
-		(at 153.67 132.08)
+		(at 17.78 139.7)
 		(size 25.4 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -328,7 +453,7 @@
 		)
 		(uuid "cdc711b4-3986-4d05-ace8-22e18ebb4f7d")
 		(property "Sheetname" "lightsounds"
-			(at 153.67 131.3684 0)
+			(at 17.78 138.9884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -339,7 +464,7 @@
 			)
 		)
 		(property "Sheetfile" "lightsounds.kicad_sch"
-			(at 153.67 146.6346 0)
+			(at 17.78 154.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
