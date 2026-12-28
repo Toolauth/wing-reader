@@ -4545,7 +4545,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "05d14336-f6cc-4bab-84c7-93e13f958df9")
 		(property "Reference" "J10"
@@ -4920,7 +4920,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "2562fdc3-5bee-466a-be4a-616f1cf9ab1f")
 		(property "Reference" "U2"
