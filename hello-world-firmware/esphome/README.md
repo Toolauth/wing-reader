@@ -1,9 +1,28 @@
-# /esphome-hello-world
-Here lives the simplest firmware examples, for use with ESPHome. 
+# ESPHome test
 
-They ought to connect all the standard/expected components, so that their state can be observed in [Home Assistant](https://www.home-assistant.io/) and [ESPHome](https://esphome.io/).
+| File | What it is |
+|---|---|
+| `feather.yaml` | Adafruit ESP32-S3 Feather, on Wi-Fi |
+| `olimex.yaml` | Olimex ESP32-POE or POE-ISO, on Ethernet |
+| `bare-esp32s3.yaml` | Bare ESP32-S3-WROOM-1 module, on Wi-Fi |
+| `common.yaml` | The tests, shared by all three. Don't install this one by itself. |
+| `secrets.yaml.example` | Template for your Wi-Fi name and password |
 
-Here is the firmware that works.   
-This was IRL tested with an [Adafruit Feather ESP32-S3 NoPSRAM](https://www.adafruit.com/product/5323) ([on platformio](https://docs.platformio.org/en/latest/boards/espressif32/adafruit_feather_esp32s3_nopsram.html))  
+## Run it
+1. Copy `common.yaml` and the file for your board into your ESPHome folder.
+2. For Wi-Fi, add `wifi_ssid` and `wifi_password` to your `secrets.yaml`. The Olimex doesn't need them.
+3. Install over USB the first time:
+   ```bash
+   esphome run feather.yaml
+   ```
+4. Tap a card, and watch the log for its number.
+5. In Home Assistant, use the buttons to test the red LED, green LED and buzzer.
 
-→ It appears the other [Feather Boards](https://learn.adafruit.com/adafruit-feather/feather-specification) have the same footprint, and all the “services” like `I2C` and `SPI` are in the same physical places. But the GPIO pin number can drift around from board to board: that is why this demo has GPIO you can commant/uncomment as needed. Also, to work in ESPHome, the board has to be supported by [Platformio](https://docs.platformio.org/en/latest/boards/)
+## Good to know
+- **Feather with PSRAM:** `feather.yaml` is for the No PSRAM version. For the other one, change `board:` to `adafruit_feather_esp32s3`.
+- **Bare module:** set `flash_size` to match yours. N4 is 4MB, N8 is 8MB and N16 is 16MB.
+- **"Strapping pin" warnings are expected.** They are for GPIO3 on the Feather and bare module, and GPIO5 and GPIO12 on the Olimex.
+- **I2C:** the Feather and bare module list any I2C devices in the log at startup. Finding none is normal if nothing is plugged into J11.
+- **No passwords are set** for Home Assistant or wireless updates, to keep the test simple. Add them before you use this on a shared network.
+
+These files pass ESPHome 2026.12.2's configuration check. They haven't been compiled yet.

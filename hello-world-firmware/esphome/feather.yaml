@@ -1,0 +1,34 @@
+# Wing-reader test: Adafruit ESP32-S3 Feather, on Wi-Fi
+# Needs common.yaml in the same folder.
+
+substitutions:
+  pin_sck: GPIO12
+  pin_pico: GPIO39    # MOSI, to the reader
+  pin_poci: GPIO38    # MISO, from the reader
+  pin_cs: GPIO14
+  pin_led_red: GPIO5
+  pin_led_grn: GPIO6
+  pin_buzz: GPIO16
+  pin_sda: GPIO3
+  pin_scl: GPIO4
+
+packages:
+  tests: !include common.yaml
+
+esphome:
+  name: wing-reader-test
+
+esp32:
+  board: adafruit_feather_esp32s3_nopsram
+  framework:
+    type: esp-idf
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+# Lists any I2C devices on J11 in the log at startup
+i2c:
+  sda: $pin_sda
+  scl: $pin_scl
+  scan: true

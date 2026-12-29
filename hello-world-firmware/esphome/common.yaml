@@ -1,0 +1,70 @@
+# Tests shared by all three wing-reader boards.
+# Don't install this file by itself. Use feather.yaml, olimex.yaml or bare-esp32s3.yaml.
+
+logger:
+api:
+ota:
+  - platform: esphome
+
+# ----- Reader: tap a card to test it -----
+spi:
+  clk_pin: $pin_sck
+  mosi_pin: $pin_pico
+  miso_pin: $pin_poci
+
+pn532_spi:
+  id: reader
+  cs_pin: $pin_cs
+  update_interval: 1s
+  on_tag:
+    then:
+      - logger.log:
+          format: "Card: %s"
+          args: ["x.c_str()"]
+      - text_sensor.template.publish:
+          id: last_card
+          state: !lambda "return x;"
+      - output.turn_on: led_grn
+      - rtttl.play: "ok:d=16,o=6,b=180:c,e,g"
+      - delay: 1s
+      - output.turn_off: led_grn
+
+text_sensor:
+  - platform: template
+    name: "Last card"
+    id: last_card
+
+# ----- LED and buzzer -----
+output:
+  - platform: gpio
+    pin: $pin_led_red
+    id: led_red
+  - platform: gpio
+    pin: $pin_led_grn
+    id: led_grn
+  - platform: ledc
+    pin: $pin_buzz
+    id: buzzer
+
+rtttl:
+  output: buzzer
+
+button:
+  - platform: template
+    name: "Test red LED"
+    on_press:
+      - output.turn_on: led_red
+      - delay: 1s
+      - output.turn_off: led_red
+  - platform: template
+    name: "Test green LED"
+    on_press:
+      - output.turn_on: led_grn
+      - delay: 1s
+      - output.turn_off: led_grn
+  - platform: template
+    name: "Test buzzer"
+    on_press:
+      - rtttl.play: "scale:d=8,o=5,b=140:c,d,e,f,g,a,b,c6"
+  - platform: restart
+    name: "Restart"
