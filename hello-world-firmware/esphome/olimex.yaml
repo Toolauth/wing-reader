@@ -1,0 +1,33 @@
+# Wing-reader test: Olimex ESP32-POE or ESP32-POE-ISO, on Ethernet
+# Needs common.yaml in the same folder.
+# On the non-ISO version, unplug Ethernet before you connect USB.
+
+substitutions:
+  pin_sck: GPIO13
+  pin_pico: GPIO16    # MOSI, to the reader
+  pin_poci: GPIO34    # MISO, from the reader
+  pin_cs: GPIO4
+  pin_led_red: GPIO32
+  pin_led_grn: GPIO33
+  pin_buzz: GPIO5
+
+packages:
+  tests: !include common.yaml
+
+esphome:
+  name: wing-reader-test
+
+esp32:
+  board: esp32-poe
+  framework:
+    type: esp-idf
+
+ethernet:
+  type: LAN8720
+  mdc_pin: GPIO23
+  mdio_pin: GPIO18
+  clk:
+    pin: GPIO17
+    mode: CLK_OUT
+  phy_addr: 0
+  power_pin: GPIO12

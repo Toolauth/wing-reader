@@ -24,6 +24,8 @@ fp-lib-table
 \#auto_saved_files#
 wing-combo-backups/*
 production/backups/*
+.history/*
+.history/
 
 # Netlist files (exported from Eeschema)
 *.net
@@ -42,3 +44,7 @@ production/netlist.ipc
 
 # Production quote files
 sierra_quote.log
+jlcpcb/*
+
+# Other's Documentation
+geometry/ESP32-POE-ISO-PINOUT.png

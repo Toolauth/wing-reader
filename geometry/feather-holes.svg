@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="213.485"
+   version="1.1"
+   viewBox="0 0 484.19998 213.485"
+   width="484.19998"
+   id="svg1236"
+   sodipodi:docname="feather-holes.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1236"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="4.6463816"
+     inkscape:cx="248.79575"
+     inkscape:cy="106.53451"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer17" />
+  <defs
+     id="defs1">
+    <style
+       type="text/css"
+       id="style1"><![CDATA[
+        .wire { fill: none; }
+        .pad { fill: #00CC00; }
+        .smd { fill: #CC0000; }
+        .via { fill: #CCCC00; }
+        .hole { fill: #000000; }
+        .text { font-family: Arial, sans-serif; }
+        ]]></style>
+  </defs>
+  <g
+     class="layer-Pads"
+     id="layer17"
+     opacity="1"
+     transform="translate(-59.400002,-57.700001)">
+    <circle
+       class="pad"
+       cx="75.400002"
+       cy="75.400002"
+       fill="#00CC00"
+       r="16"
+       id="circle812" />
+    <circle
+       class="drill"
+       cx="75.400002"
+       cy="75.400002"
+       fill="#000000"
+       r="12.5"
+       id="circle813" />
+    <circle
+       class="pad"
+       cx="75.400002"
+       cy="253.2"
+       fill="#00CC00"
+       r="16"
+       id="circle814" />
+    <circle
+       class="drill"
+       cx="75.400002"
+       cy="253.2"
+       fill="#000000"
+       r="12.5"
+       id="circle815" />
+    <circle
+       class="drill"
+       cx="494.5"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle817" />
+    <circle
+       class="drill"
+       cx="469.10001"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle819" />
+    <circle
+       class="drill"
+       cx="443.70001"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle821" />
+    <circle
+       class="drill"
+       cx="418.29999"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle823" />
+    <circle
+       class="drill"
+       cx="392.89999"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle825" />
+    <circle
+       class="drill"
+       cx="367.5"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle827" />
+    <circle
+       class="drill"
+       cx="342.10001"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle829" />
+    <circle
+       class="drill"
+       cx="316.70001"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle831" />
+    <circle
+       class="drill"
+       cx="291.29999"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle833" />
+    <circle
+       class="drill"
+       cx="265.89999"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle835" />
+    <circle
+       class="drill"
+       cx="240.5"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle837" />
+    <circle
+       class="drill"
+       cx="215.10001"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle839" />
+    <circle
+       class="drill"
+       cx="189.7"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle841" />
+    <circle
+       class="drill"
+       cx="164.3"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle843" />
+    <circle
+       class="drill"
+       cx="138.89999"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle845" />
+    <circle
+       class="drill"
+       cx="113.5"
+       cy="265.89999"
+       fill="#000000"
+       r="5"
+       id="circle847" />
+    <circle
+       class="drill"
+       cx="215.10001"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle849" />
+    <circle
+       class="drill"
+       cx="240.5"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle851" />
+    <circle
+       class="drill"
+       cx="265.89999"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle853" />
+    <circle
+       class="drill"
+       cx="291.29999"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle855" />
+    <circle
+       class="drill"
+       cx="316.70001"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle857" />
+    <circle
+       class="drill"
+       cx="342.10001"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle859" />
+    <circle
+       class="drill"
+       cx="367.5"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle861" />
+    <circle
+       class="drill"
+       cx="392.89999"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle863" />
+    <circle
+       class="drill"
+       cx="418.29999"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle865" />
+    <circle
+       class="drill"
+       cx="443.70001"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle867" />
+    <circle
+       class="drill"
+       cx="469.10001"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle869" />
+    <circle
+       class="drill"
+       cx="494.5"
+       cy="62.700001"
+       fill="#000000"
+       r="5"
+       id="circle871" />
+  </g>
+  <g
+     class="layer-Holes"
+     id="layer45"
+     opacity="1"
+     style="display:inline"
+     transform="translate(-59.400002,-57.700001)">
+    <circle
+       class="hole"
+       cx="532.59998"
+       cy="260.185"
+       fill="black"
+       r="11"
+       id="circle1235" />
+    <circle
+       class="hole"
+       cx="532.59998"
+       cy="69.050003"
+       fill="black"
+       r="11"
+       id="circle1236" />
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+# Toolauth Wing-Reader with the bare ESP32-S3-WROOM-1 module (U2)
+# Matches the wing-reader schematic: same reader, LED, buzzer and I2C pins
+# as adafruit_feather_esp32s3.yaml. Works with any WROOM-1 module, because
+# GPIO35-37 (used by octal PSRAM) are left alone.
+substitutions:
+  pin_buzzer: GPIO16
+  pin_red_led: GPIO5
+  pin_grn_led: GPIO6
+  pin_i2c_sda: GPIO3
+  pin_i2c_scl: GPIO4
+  # PN532 reader bus
+  pin_sck: GPIO12
+  pin_pico: GPIO39
+  pin_poci: GPIO38
+  pin_cs_jst: GPIO14
+  pin_rstpdn: GPIO15           # RSTPD_N, reader reset input. Use for reset_pin.
+  pin_reader_irq: GPIO8        # IRQ, output from the reader: input only
+  pin_reader_rst0: GPIO17      # RST0, output from the reader: input only, never reset_pin
+  # Spare pins on J22
+  pin_spare1: GPIO9
+  pin_spare2: GPIO11
+  pin_spare3: GPIO13
+  pin_spare4: GPIO18
+  buzzer_max_volume: "1.0"
+
+esp32:
+  board: esp32-s3-devkitc-1
+  variant: esp32s3
+  flash_size: 8MB              # match the module: N4 = 4MB, N8 = 8MB, N16 = 16MB
+  framework:
+    type: esp-idf
+    version: recommended
+
+output:
+  - platform: ledc
+    pin: $pin_buzzer
+    id: buzzer
+    max_power: $buzzer_max_volume

@@ -1,138 +1,340 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "586efc0f-7de2-49a7-ac21-ecfef2f716d6")
 	(paper "USLetter")
 	(title_block
-		(title "ToolAuth Hardware | Overview | ESP32-DEVKITC-V4")
-		(date "2025-11-02")
-		(rev "1.4.3")
+		(title "Toolauth Wing-Reader | Overview")
+		(date "2026-12-26")
+		(rev "1.4.4")
 		(company "Corey Rice & MakeHaven")
-		(comment 1 "Highest Level Overview")
+		(comment 1 "RFID reader board for a Feather ESP32-S3, Olimex-POE or bare ESP32-S3.")
+		(comment 2 "One assembled board for all three. Sockets, module and USB-C are added by hand.")
 	)
 	(lib_symbols)
-	(text "Toolauth | Wing-Reader"
+	(rectangle
+		(start 139.7 36.83)
+		(end 264.16 58.42)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0c8d4e32-1057-4deb-9df8-156e8d674484")
+	)
+	(rectangle
+		(start 15.24 81.28)
+		(end 137.16 137.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2a196c20-c0c1-4038-9183-ca04bdef1967")
+	)
+	(rectangle
+		(start 15.24 36.83)
+		(end 137.16 78.74)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6ddebdb0-4f58-484d-bd05-e41c3344b87e")
+	)
+	(rectangle
+		(start 139.7 97.79)
+		(end 264.16 115.57)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aee62dab-e174-40ca-8b89-0edcabf4db02")
+	)
+	(rectangle
+		(start 139.7 60.96)
+		(end 264.16 95.25)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "de1ff8c6-3399-4992-9ef4-8567bb5256f5")
+	)
+	(rectangle
+		(start 139.7 118.11)
+		(end 264.16 137.16)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ec44f943-1dcb-46e5-8e2c-05c122164bff")
+	)
+	(text "Specification: https://learn.adafruit.com/adafruit-feather/feather-specification"
 		(exclude_from_sim no)
-		(at 22.86 36.83 0)
+		(at 142.24 50.41 0)
 		(effects
 			(font
-				(size 10 10)
-				(thickness 2)
+				(size 1.5 1.5)
+			)
+			(justify left top)
+			(href "https://learn.adafruit.com/adafruit-feather/feather-specification")
+		)
+		(uuid "122b7f73-c3f7-4aa9-9986-1b32e8565fc6")
+	)
+	(text "Soldered to the board for the lowest profile, with its own USB-C port and regulator. Also\nneeds JP2 closed."
+		(exclude_from_sim no)
+		(at 142.24 105.41 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "27ee5e5b-b9bf-4c35-85af-1fc2a7a01eaa")
+	)
+	(text "This MCU gets a lot of love in the Toolauth project, for reliability."
+		(exclude_from_sim no)
+		(at 142.24 80.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "5c0ed934-d450-471b-8911-ba59413badd1")
+	)
+	(text "Option 2: Olimex-POE or Olimex-POE-ISO"
+		(exclude_from_sim no)
+		(at 142.24 63.5 0)
+		(effects
+			(font
+				(size 2.54 2.54)
 				(bold yes)
-				(italic yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "263a917f-5785-48e0-993a-40dec48716de")
+		(uuid "65832a9c-168b-452c-89ad-58c238e6e80a")
 	)
-	(text "This shows a component to represent the \nOlimex POE Board.\n"
+	(text "Option 3: Bare ESP32-S3 Module"
 		(exclude_from_sim no)
-		(at 177.292 102.108 0)
+		(at 142.24 100.33 0)
 		(effects
 			(font
-				(size 1.75 1.75)
-			)
-			(justify left bottom)
-		)
-		(uuid "4d3e8d86-9969-4d55-bca7-b51955568ad4")
-	)
-	(text "This is a collection of the simple circuits \nthat translate between voltage levels, break \nout the programming buttons for the Feather, \ncontrol the buzzer, and control the indicator \nLEDs. Many of these circuits use a mix of 3.3v\nand 5 volts to be as bright/loud as possible.\n"
-		(exclude_from_sim no)
-		(at 62.484 171.196 0)
-		(effects
-			(font
-				(size 1.75 1.75)
-			)
-			(justify left bottom)
-		)
-		(uuid "539e4f8e-e1f4-480d-8110-023df9c197ee")
-	)
-	(text "Feather Core"
-		(exclude_from_sim no)
-		(at 38.1 93.98 0)
-		(effects
-			(font
-				(size 3.5 3.5)
+				(size 2.54 2.54)
 				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "622c2c18-5521-4548-9008-6e617bd463fe")
+		(uuid "68408b88-de0a-4c94-b21a-3386763277cd")
 	)
-	(text "These are the connections for I2C, SPI, and \nthe Feather headers. There is also a 3.3V \nlinear regulator to power these daughter \nboards, without placing more draw on the \nFeather's onboard linear regulator (this \nincludes powering the ADE7953)."
+	(text "Design files: https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware"
 		(exclude_from_sim no)
-		(at 65.278 200.152 0)
+		(at 142.24 84.03 0)
 		(effects
 			(font
-				(size 1.75 1.75)
+				(size 1.5 1.5)
 			)
-			(justify left bottom)
+			(justify left top)
+			(href "https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware")
 		)
-		(uuid "6bec87f9-1993-4ea9-a2f1-fd00a9c8ea5d")
+		(uuid "7dc971dc-8752-4baf-9726-4eac472ea3c2")
 	)
-	(text "Lights, Sounds & Status"
+	(text "The rest of the schematic is split into several pages to keep it clear. Start with the\nmicrocontroller page."
 		(exclude_from_sim no)
-		(at 33.02 151.13 0)
+		(at 17.78 88.9 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "7fafac8a-52b1-48c9-8440-53e417a3d27b")
+	)
+	(text "RFID reader board for tool authorization in a shared workshop."
+		(exclude_from_sim no)
+		(at 15.24 28.194 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "81b10c7c-a26d-44ad-8af5-0b101c1751bc")
+	)
+	(text "Everything here runs at 3.3VDC or 5VDC. There are no other voltage levels and no\nalternating current."
+		(exclude_from_sim no)
+		(at 17.78 61.23 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "92638b37-019e-4138-ba0d-966fda052f27")
+	)
+	(text "About"
+		(exclude_from_sim no)
+		(at 17.78 39.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
 				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "826efca0-440d-4e6e-becc-21b429a40c50")
+		(uuid "92f01fb7-56ff-43dd-9261-331698e6d6cc")
 	)
-	(text "This shows a component to represent the \nAdafruit Feather board, as it will be \nseated in place. However, the component \nitself is not included on the circuit \nboard, instead seating into some breakout \nheaders for easy replacement. This page \nis for reference only, not design.\n----\nExperience implementing things like this on \nnetworks has taught us that it can be handy\nto be able to get a new device/MAC address \nwithout needing to rewire the entire 'box'\nthat connects to the tool."
+	(text "This device helps simplify setting up and managing tool authorization in a shared\nworkshop. It is designed for MakeHaven, in New Haven, Connecticut, USA, building on a\nprevious solution."
 		(exclude_from_sim no)
-		(at 70.612 132.842 0)
+		(at 17.78 44.45 0)
 		(effects
 			(font
-				(size 1.75 1.75)
+				(size 1.5 1.5)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "8c75586b-2c96-44bc-acc9-6f72cccbf206")
+		(uuid "985973f9-faf1-44d8-af6c-0cc640ff00bc")
 	)
-	(text "Part of the Toolauth Project: https://github.com/Toolauth/\n\nThis device is intended to help simplify the process of setting up and managing tool authorization \ncontrol, in a shared workshop environment. \n\nSpecifically, this is designed for use at MakeHaven, in New Haven, Connecticut, USA from a previous\nsolution. The circuit board shown here includes a place for an Adafruit Feather ESP32 microcontroller \n(with wifi) to sit into place, and manage the functions of the board and ultimately control access \nto power a tool. This schematic is broken into several pages to better clarify the circuit.\n"
+	(text "Schematic Pages"
 		(exclude_from_sim no)
-		(at 36.068 79.502 0)
+		(at 17.78 83.82 0)
 		(effects
 			(font
-				(size 2.5 2.5)
+				(size 2.54 2.54)
+				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
+		)
+		(uuid "adc1fdd2-0afb-4eff-b01d-a2cc12668294")
+	)
+	(text "Part of the Toolauth Project: https://github.com/Toolauth/"
+		(exclude_from_sim no)
+		(at 17.78 67.19 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
 			(href "https://github.com/Toolauth/")
 		)
-		(uuid "b6c06f01-68a4-445d-9847-bc7bc38fecfe")
+		(uuid "c721a130-5f63-47d6-909f-df4922504cd2")
 	)
-	(text "Breakout Board Connections"
+	(text "Toolauth Wing-Reader"
 		(exclude_from_sim no)
-		(at 33.02 181.61 0)
+		(at 15.24 25.4 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 5 5)
 				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "c0e4a0c3-b4e7-4b73-8a44-b5fc7ad3a0fc")
+		(uuid "ce02dbd0-44ae-4dd6-b1b3-d0ec453ff21d")
 	)
-	(text "Olimex POE Core"
+	(text "Use WROOM versions only. WROVER versions use GPIO16 internally."
 		(exclude_from_sim no)
-		(at 139.7 95.25 0)
+		(at 142.24 76.97 0)
 		(effects
 			(font
-				(size 3.5 3.5)
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "df4419fa-c68d-4402-996d-bfac35fe42d9")
+	)
+	(text "Plugs into sockets and is powered through its USB-C port from a POE splitter. Pins follow\nToolauth conventions, for simplicity."
+		(exclude_from_sim no)
+		(at 142.24 44.45 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f148a5e6-5e77-442a-aa6c-bfe1242b95d4")
+	)
+	(text "One Board, Fit One Option"
+		(exclude_from_sim no)
+		(at 142.24 120.65 0)
+		(effects
+			(font
+				(size 2.54 2.54)
 				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "dbd1f350-e4c5-4429-a6b6-5a6ec1b0cb6f")
+		(uuid "f55f7d8a-bf5a-45a6-85d2-9f9dc41ed149")
+	)
+	(text "Option 1: Adafruit ESP32-S3 Feather"
+		(exclude_from_sim no)
+		(at 142.24 39.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f6e0438e-5d07-4441-a484-b87c5c7fa364")
+	)
+	(text "Plugs into sockets and is powered over Ethernet (POE), for a more reliable connection. The\nISO version is a favorite, because it can safely be programmed over USB while plugged in to\nPOE. On the non-ISO version, unplug Ethernet first."
+		(exclude_from_sim no)
+		(at 142.24 68.58 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "fba022db-31df-426b-b411-3a8185011ae6")
+	)
+	(text "The board reads RFID cards and shows the result with a status LED and a buzzer. It takes\none microcontroller, which talks to the rest of the Toolauth system over the network.\nOther Toolauth boards switch the power to tools."
+		(exclude_from_sim no)
+		(at 17.78 52.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "fe6d6642-e50c-4fc1-ab7f-50bccfde2da0")
+	)
+	(text "The small parts are assembled at the factory. Solder on the sockets, or the bare module and\nUSB-C, as needed. All options share the same signals, so fit only one."
+		(exclude_from_sim no)
+		(at 142.24 125.73 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "ffc932b5-ac03-426e-a4ba-93013e2584f3")
 	)
 	(sheet
-		(at 34.29 184.15)
-		(size 25.4 13.97)
+		(at 55.88 102.87)
+		(size 41.91 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -143,11 +345,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
-		(uuid "506d3b2e-db67-49ef-9dc7-436bf52560b8")
-		(property "Sheetname" "Breakout Connectors"
-			(at 34.29 183.4384 0)
+		(uuid "3f0e9b91-fe15-47d5-84d6-aa71b368b91e")
+		(property "Sheetname" "microcontroller"
+			(at 55.88 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -155,8 +359,10 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "breakoutconnect.kicad_sch"
-			(at 34.29 198.7046 0)
+		(property "Sheetfile" "microcontroller.kicad_sch"
+			(at 55.88 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -165,135 +371,9 @@
 			)
 		)
 		(instances
-			(project "wing-combo"
+			(project "wing-reader"
 				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 34.29 154.94)
-		(size 25.4 13.97)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "a9b64ffa-3616-454e-ac13-8aa038bd93ff")
-		(property "Sheetname" "Lights Sounds Status"
-			(at 34.29 154.2284 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "lightoundstatus.kicad_sch"
-			(at 34.29 169.4946 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "wing-combo"
-				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6"
-					(page "8")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 39.37 97.79)
-		(size 25.4 13.97)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "e38685ed-c36f-4633-b675-11c78e6d84af")
-		(property "Sheetname" "Feather Core"
-			(at 39.37 97.0784 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "feathercore.kicad_sch"
-			(at 39.37 112.3446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "wing-combo"
-				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 143.51 99.06)
-		(size 30.48 15.24)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "e41593bc-bf10-4b01-8ab1-2f9c964173ca")
-		(property "Sheetname" "Olimex POE Core"
-			(at 143.51 98.3484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "olimexpoecore.kicad_sch"
-			(at 143.51 114.8846 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "wing-combo"
-				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6"
-					(page "5")
+					(page "2")
 				)
 			)
 		)

@@ -1,0 +1,485 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5bb54eab-2962-4397-a18e-c5fdb30ff9d0")
+	(paper "USLetter")
+	(title_block
+		(title "Microcontroller Overview")
+		(date "2026-12-26")
+		(rev "1.4.4")
+		(company "Corey Rice & MakeHaven")
+		(comment 1 "Links to the MCU options and their shared circuits.")
+		(comment 2 "Fit only one MCU: Feather, Olimex-POE, or bare ESP32-S3.")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 139.7 58.42)
+		(end 264.16 91.44)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0c43187a-da98-40e3-aa9f-b76ba37f4c03")
+	)
+	(rectangle
+		(start 15.24 129.54)
+		(end 137.16 162.56)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "21091590-6152-41a7-b6ad-9fdef3cf4c57")
+	)
+	(rectangle
+		(start 139.7 93.98)
+		(end 264.16 127)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "450ff4b0-ed30-46c0-a4b1-e5898c8d6f52")
+	)
+	(rectangle
+		(start 15.24 93.98)
+		(end 137.16 127)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a9499995-6955-4d09-91a2-cd5e191cc8bc")
+	)
+	(rectangle
+		(start 15.24 36.83)
+		(end 264.16 55.88)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9f96ad8-61d3-4158-a499-afecda8047d3")
+	)
+	(rectangle
+		(start 15.24 58.42)
+		(end 137.16 91.44)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d7d417c6-bbb8-4776-b8e1-9fce788bda07")
+	)
+	(text "The status LED, the buzzer, and headers for optional reset and\nboot buttons. The buzzer runs from 5V to be as loud as possible.\nThe LED runs from 3.3V."
+		(exclude_from_sim no)
+		(at 50.8 138.94 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "19423096-7f35-4eb8-a0f2-435325708b41")
+	)
+	(text "Sockets for the Feather and Olimex, the PN532 reader connections\n(SPI), an I2C connector and spare pins (J22). The 3.3V supply\ncomes from whichever MCU option is fitted."
+		(exclude_from_sim no)
+		(at 175.26 103.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "38ea02e1-40ac-4e72-8de1-6abcea2cb587")
+	)
+	(text "Three MCU options, used one at a time, and the circuits they share."
+		(exclude_from_sim no)
+		(at 15.24 28.194 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "45319cc8-d26d-4575-ac9e-62ad43ed8292")
+	)
+	(text "Feather"
+		(exclude_from_sim no)
+		(at 17.78 60.96 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "4b530587-73d4-4b7f-8719-3efa95ec41c4")
+	)
+	(text "An ESP32-S3-WROOM-1 soldered to the board, with its own USB-C\nport and 3.3V regulator. The module and USB-C are fitted by\nhand. Then close JP2."
+		(exclude_from_sim no)
+		(at 50.8 103.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "b46e793a-3333-4a35-a19a-e742d0355f38")
+	)
+	(text "Olimex-POE"
+		(exclude_from_sim no)
+		(at 142.24 60.96 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c0d750d9-b67e-46d7-935b-2dab8ea5ab0d")
+	)
+	(text "Past experience and makerspace spirit guided us here. A removable MCU is easier to program, and you can replace a problem board, and get a new MAC address, without rewiring the entire box\nthat connects to the tool. The bare module is the low-profile exception."
+		(exclude_from_sim no)
+		(at 17.78 44.45 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "cae5314b-729a-47e0-a975-244affed09cb")
+	)
+	(text "Microcontroller Overview"
+		(exclude_from_sim no)
+		(at 15.24 25.4 0)
+		(effects
+			(font
+				(size 5 5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9516bd4-f378-4e52-9a14-8a52258045f6")
+	)
+	(text "Breakout Connections"
+		(exclude_from_sim no)
+		(at 142.24 96.52 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ea78f668-b424-4cf2-9ea2-2697b73dee97")
+	)
+	(text "Reference page for the Adafruit ESP32-S3 Feather, powered\nthrough its USB-C port from a POE splitter. The board itself is\nnot part of this circuit board. It plugs into sockets."
+		(exclude_from_sim no)
+		(at 50.8 67.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "ee27efad-c733-4d12-b77c-2f90d47bc585")
+	)
+	(text "Reference page for the Olimex-POE or Olimex-POE-ISO, powered over\nEthernet. The board itself is not part of this circuit board. It\nplugs into sockets."
+		(exclude_from_sim no)
+		(at 175.26 67.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f404f562-cf98-4472-ab7c-2ee782a1be0f")
+	)
+	(text "Why a Removable MCU?"
+		(exclude_from_sim no)
+		(at 17.78 39.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f5098604-822c-4bc8-afad-fb5ab0e1db22")
+	)
+	(text "Bare ESP32-S3 Module"
+		(exclude_from_sim no)
+		(at 17.78 96.52 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "fa278e12-3157-4d4b-842a-33d7660bc80d")
+	)
+	(text "Lights, Sounds & Status"
+		(exclude_from_sim no)
+		(at 17.78 132.08 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "fb602fa8-2875-496e-8a1f-1c43b5372751")
+	)
+	(sheet
+		(at 17.78 68.58)
+		(size 25.4 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "72caadd5-963d-408a-b010-ddf83ca901da")
+		(property "Sheetname" "feather"
+			(at 17.78 67.8684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32core.kicad_sch"
+			(at 17.78 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "wing-reader"
+				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 104.14)
+		(size 25.4 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "76df30f3-bf0f-4a81-9e12-488966ab08bf")
+		(property "Sheetname" "breakoutboards"
+			(at 142.24 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "breakoutboards.kicad_sch"
+			(at 142.24 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "wing-reader"
+				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 68.58)
+		(size 25.4 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8d6e1ab2-1f9c-4406-b713-a5d80adf3b14")
+		(property "Sheetname" "olimex-poe"
+			(at 142.24 67.8684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "olimex-poe.kicad_sch"
+			(at 142.24 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "wing-reader"
+				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 104.14)
+		(size 25.4 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "940e6eee-700b-4cf1-a4b8-b55117ba7d53")
+		(property "Sheetname" "ESP32 Module"
+			(at 17.78 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32-module.kicad_sch"
+			(at 17.78 118.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "wing-reader"
+				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 139.7)
+		(size 25.4 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cdc711b4-3986-4d05-ace8-22e18ebb4f7d")
+		(property "Sheetname" "lightsounds"
+			(at 17.78 138.9884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lightsounds.kicad_sch"
+			(at 17.78 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "wing-reader"
+				(path "/586efc0f-7de2-49a7-ac21-ecfef2f716d6/3f0e9b91-fe15-47d5-84d6-aa71b368b91e"
+					(page "4")
+				)
+			)
+		)
+	)
+)

@@ -26,7 +26,7 @@ jobs:
         run: |
           zip -r "fab-files-${{ github.ref_name }}.zip" \
           production \
-          wing-combo.pdf 
+          wing-reader.pdf 
           
       # 3. Zip the source/project files for archiving
       - name: Zip Source Files
